@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #FFFFFF;
+  --color-box: #FFFFFF;
+  --box-border: #E5E7EB;
+  --box-sd: #E2E8F080;
+  --heading-1: #172554;
+  --heading-2: #1F2937;
+  --heading-3: #374151;
+
+  --color-platinum: #D8DBE2;
+  --color-yale: #246aab;
+  --color-cordovan: #902D41;
+  --color-fern: #44763B;
+  --color-ash: #94A191;
+  --color-gr-green: #0b5b1f;
+}
+
+/* For some reason these need to be rgb or it breaks */
+.dark {
+  --color-bg: 3 7 18;
+  --color-box: 17 24 39;
+  --box-border: 243 244 246 / 0.1;
+  --box-sd: transparent;
+  --heading-1: 255 255 255; 
+  --heading-2: 243 244 246;
+  --heading-3: 209 213 219;
+
+  /* Platinum is really just a highlight color, so just make it dark for the dark mode.*/
+  --color-platinum: #1f273f;
+}
+
+@layer utilities {
+  .bg-body {
+    background-color: rgb(var(--color-bg));
+  }
+  .bg-box-bg {
+    background-color: rgb(var(--color-box));
+  }
+  .text-heading-1 {
+    color: rgb(var(--heading-1));
+  }
+  .text-heading-2 {
+    color: rgb(var(--heading-2));
+  }
+  .text-heading-3 {
+    color: rgb(var(--heading-3));
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+}
